@@ -1,5 +1,5 @@
 ---
-name: biaori-grammar-inline
+name: biaori-grammar
 description: 根据日语句子的接续和义项，用本技能正文内置的《新版中日交流标准日本语》第二版初级、中级四册索引定位原书页码。
 ---
 
