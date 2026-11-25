@@ -24,7 +24,3 @@ cp skills/biaori-grammar/SKILL.md ~/.agents/skills/biaori-grammar/
 > 请按附件里的索引查「天気予報によると、明日は雨が降るそうです」中的「そうです」，给出用法、课次、原书页码和条目 ID。
 
 核对结果：传闻，初级下册第 32 课，原书第 82 页，`E2-P098-B02`。
-
-## 完整参考资料
-
-需要核对教材讲解和例句时，可查阅[四册合并 TXT](data/biaori-index.txt)。该文件单独保存，安装技能时只需上面的 Markdown 文件。
