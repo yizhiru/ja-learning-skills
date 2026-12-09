@@ -30,14 +30,19 @@
 
 校订《大家的日语》条目时，请同步更新总索引和对应分册。
 
+## TRY! N1 语法查询
+
+[`$try-n1-grammar`](skills/try-n1-grammar/SKILL.md) 内置《TRY 新日语能力考试 N1 语法必备》十章的 123 条语法、书后句型变体和 Plus 补充句型。可按原书编号、日语例句或句型查询章节和印刷页码。上传这一个 `SKILL.md` 即可在 Gemini 导入。
+
 ## Codex
 
-下载或克隆本仓库后，在仓库根目录运行以下命令安装标日和大家的日语技能（macOS / Linux）。也可以只在 `in` 后列出所需的技能名。
+下载或克隆本仓库后，在仓库根目录运行以下命令安装语法查询技能（macOS / Linux）。也可以只在 `in` 后列出所需的技能名。
 
 ```sh
 for skill in \
   biaori-grammar biaori-grammar-e1 biaori-grammar-e2 biaori-grammar-i1 biaori-grammar-i2 \
-  minna-grammar minna-grammar-e1 minna-grammar-e2 minna-grammar-i1 minna-grammar-i2
+  minna-grammar minna-grammar-e1 minna-grammar-e2 minna-grammar-i1 minna-grammar-i2 \
+  try-n1-grammar
 do
   mkdir -p "$HOME/.agents/skills/$skill"
   cp "skills/$skill/SKILL.md" "$HOME/.agents/skills/$skill/"
