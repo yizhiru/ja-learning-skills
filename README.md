@@ -4,7 +4,7 @@
 
 ## 标日语法查询
 
-第二版《新版中日交流标准日本语》可以按正在学习的册次选用技能。跨册查询或不确定册次时，使用四册总索引。
+第二版《新版中日交流标准日本语》的初级、中级可按册查询，也可用初中级四册总索引跨册查询。高级上下册共用一个技能，支持按日文例句、句型或以 `A1-`（上册）、`A2-`（下册）开头的条目 ID 查询。
 
 | 范围 | 课次 | 条目数 | 技能 |
 | --- | --- | ---: | --- |
@@ -12,9 +12,12 @@
 | 初级下册 | 第 25–48 课 | 201 | [`$biaori-grammar-e2`](skills/biaori-grammar-e2/SKILL.md) |
 | 中级上册 | 第 1–16 课 | 301 | [`$biaori-grammar-i1`](skills/biaori-grammar-i1/SKILL.md) |
 | 中级下册 | 第 17–32 课 | 319 | [`$biaori-grammar-i2`](skills/biaori-grammar-i2/SKILL.md) |
-| 四册总索引 | 初级、中级上下册 | 1,042 | [`$biaori-grammar`](skills/biaori-grammar/SKILL.md) |
+| 初中级四册总索引 | 初级、中级上下册 | 1,042 | [`$biaori-grammar`](skills/biaori-grammar/SKILL.md) |
+| 高级上下册 | 上册第 1–12 课，下册第 13–24 课 | 534 | [`$biaori-grammar-advanced`](skills/biaori-grammar-advanced/SKILL.md) |
 
-校订标日条目时，请同步更新总索引和对应分册。
+高级技能收录 317 条课文与会话讲解、217 条书后索引记录。同一句型可能同时出现在讲解和书后索引中。
+
+校订初中级条目时，请同步更新四册总索引和对应分册。高级条目统一在高级技能中维护。
 
 ## 大家的日语语法查询
 
@@ -41,6 +44,7 @@
 ```sh
 for skill in \
   biaori-grammar biaori-grammar-e1 biaori-grammar-e2 biaori-grammar-i1 biaori-grammar-i2 \
+  biaori-grammar-advanced \
   minna-grammar minna-grammar-e1 minna-grammar-e2 minna-grammar-i1 minna-grammar-i2 \
   try-n1-grammar
 do
@@ -62,6 +66,12 @@ done
 > 请按附件里的索引查「天気予報によると、明日は雨が降るそうです」中的「そうです」，给出用法、课次、原书页码和条目 ID。
 
 核对结果：传闻，初级下册第 32 课，原书第 82 页，`E2-P098-B02`。
+
+使用标日高级技能时，可以同时查课文讲解页和书后索引页。
+
+> 请查高级上册「～に限らず」的讲解页和书后索引页，并给出各自的条目 ID。
+
+高级上册第 1 课在原书第 11 页讲解「～に限らず」（`A1-L01-G05`），书后索引在第 268 页列出该句型（`A1-L01-I05`）。
 
 使用《大家的日语》初级 2 或总索引时，可以这样提问。
 
